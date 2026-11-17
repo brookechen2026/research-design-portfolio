@@ -28,6 +28,6 @@ The design was informed by related research, Universal Design for Learning, and 
 
 ## Little Data Detectives
 
-An interactive data-literacy website for grades 4–6, developed as the CI479 final project. Learners organize survey responses, interpret charts, and use evidence to make and reconsider recommendations.
+An interactive data-literacy website for grades 4–6, developed as the CI479: Online Learning Platform final project. Learners organize survey responses and use evidence to make and reconsider recommendations.
 
 [View website source and project materials](little_data_detectives/)
