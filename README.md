@@ -25,3 +25,9 @@ The design was informed by related research, Universal Design for Learning, and 
 - [Interactive prototype — Figma Make](https://www.figma.com/make/L0fWs0PU39hwpArkY3Epma/Onboarding-and-Language-Selection)
 
 **Team:** Tim Mora, Rachel Aders, and Xiaoxi Chen.
+
+## Little Data Detectives
+
+An interactive data-literacy website for grades 4–6, developed as the CI479 final project. Learners organize survey responses, interpret charts, and use evidence to make and reconsider recommendations.
+
+[View website source and project materials](little_data_detectives/)
