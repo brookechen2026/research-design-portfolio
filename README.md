@@ -34,9 +34,11 @@ The design was informed by related research, Universal Design for Learning, and 
 
 An interactive data-literacy website for grades 4–6, developed as the CI479: Online Learning Platform final project. Learners organize survey responses and use evidence to make and reconsider recommendations.
 
-![Little Data Detectives Week 7 opening screen introducing the recess survey and its twelve practice votes](screenshots/little-data-detectives-recess-survey.svg)
+<img width="938" height="657" alt="截屏2026-12-07 下午7 14 12" src="https://github.com/user-attachments/assets/8f3c0475-f55d-423c-880f-4911193c3bd9" />
 
-![Little Data Detectives Week 7 completion screen with a congratulatory message and an example final reflection](screenshots/little-data-detectives-week-complete.svg)
+<img width="938" height="657" alt="截屏2026-12-07 下午7 14 33" src="https://github.com/user-attachments/assets/1f75dc05-5ef9-4991-ad12-64806c012b7e" />
+
+
 
 - [View website source and project materials](little_data_detectives/)
 - [View the full screenshot walkthrough](little_data_detectives/LittleDataDetectives_Screenshots.pdf)
