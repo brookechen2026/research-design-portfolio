@@ -28,10 +28,6 @@ The design was informed by related research, Universal Design for Learning, and 
 - [Final presentation](asl-aspire-redesign/ASL%20Aspire%20Redesign%20Final%20Presentation%20%281%29.pdf)
 - [Interactive prototype — Figma Make](https://www.figma.com/make/L0fWs0PU39hwpArkY3Epma/Onboarding-and-Language-Selection)
 
-![ASL Aspire Redesign presentation slide listing the dashboard, separate sign and written language choices, personalized lessons, badges, leaderboard, and adaptive pacing](screenshots/asl-aspire-prototype-highlights.svg)
-
-*Prototype design highlights from the final presentation.*
-
 **Team:** Tim Mora, Rachel Aders, and Xiaoxi Chen.
 
 ## Little Data Detectives
